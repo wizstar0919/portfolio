@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강민석 | Portfolio · 컨설턴트(BA)</title>
+<meta name="description" content="고객의 업무를 이해하고 정확한 시스템으로 설계하는 BA, 강민석의 포트폴리오">
+<meta property="og:title" content="강민석 | Portfolio">
+<meta property="og:description" content="고객의 업무를 이해하고 정확한 시스템으로 설계하는 BA">
+<meta property="og:image" content="../assets/img/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#ffffff; --bg-soft:#f6f7f9; --ink:#111418; --ink-2:#4a5160; --ink-3:#8a91a0;
+    --line:#e6e8ec; --accent:#2f5bea; --accent-soft:#eef2fe; --card:#ffffff; --warn:#e0484f;
+    --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
+    --radius:16px; --max:1120px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0e1116; --bg-soft:#151a21; --ink:#eef1f5; --ink-2:#b4bccb; --ink-3:#7f889a;
+      --line:#252c36; --accent:#7c9cff; --accent-soft:#1b2440; --card:#141920; --warn:#ff7b81;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0e1116; --bg-soft:#151a21; --ink:#eef1f5; --ink-2:#b4bccb; --ink-3:#7f889a;
+    --line:#252c36; --accent:#7c9cff; --accent-soft:#1b2440; --card:#141920; --warn:#ff7b81;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  html:has(dialog[open]){overflow:hidden}
+  body{font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  button{font-family:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);
+     backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;letter-spacing:-.02em;font-size:18px}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14.5px;color:var(--ink-2)}
+  .nav ul a:hover{color:var(--ink)}
+  .nav-right{display:flex;align-items:center}
+  .view-btn{border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+     height:34px;padding:0 14px;cursor:pointer;font-size:13px;font-weight:600;margin-left:20px;white-space:nowrap}
+  .theme-btn{border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+     width:34px;height:34px;cursor:pointer;font-size:15px;margin-left:8px}
+  .view-btn:hover,.theme-btn:hover{color:var(--ink)}
+
+  /* hero */
+  .hero{padding:88px 0 72px;background:
+     radial-gradient(900px 400px at 85% -10%,var(--accent-soft),transparent 70%)}
+  .hero .wrap{display:grid;grid-template-columns:1fr 260px;gap:64px;align-items:center}
+  .hero .wrap.kpi-wrap{display:block}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+     padding:6px 12px;border-radius:999px;margin-bottom:22px}
+  .hero-name{font-size:32px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
+  .hero-name span{font-size:20px;font-weight:600;color:var(--ink-3);margin-left:10px}
+  .hero h1{font-size:clamp(30px,3.9vw,44px);line-height:1.24;letter-spacing:-.03em;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{margin-top:22px;font-size:17.5px;color:var(--ink-2);text-wrap:pretty}
+  .hero-meta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;padding:12px 20px;border-radius:12px;
+     border:1px solid var(--line);background:var(--card);transition:.15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .photo{position:relative}
+  .photo img{border-radius:24px;aspect-ratio:3/4;object-fit:cover;width:100%;box-shadow:var(--shadow);background:#fff}
+  .photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--accent);border-radius:24px;z-index:-1;opacity:.35}
+
+  /* kpi */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+  .kpi{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;transition:.15s}
+  .kpi:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .kpi b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;color:var(--accent);line-height:1.15}
+  .kpi strong{display:block;font-size:15px;margin-top:8px;line-height:1.4}
+  .kpi span{display:block;font-size:13.5px;color:var(--ink-2);margin-top:2px;line-height:1.45}
+
+  /* sections */
+  section.block{padding:96px 0;border-top:1px solid var(--line)}
+  section.block.soft{background:var(--bg-soft)}
+  .sec-head{margin-bottom:40px}
+  .sec-head .num{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.025em;margin-top:6px}
+  .sec-head p{color:var(--ink-2);margin-top:8px;max-width:720px}
+
+  /* fit */
+  .fit{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+  .fit-row{display:grid;grid-template-columns:230px 1fr 100px;gap:28px;padding:24px 30px;border-bottom:1px solid var(--line);align-items:start}
+  .fit-row:last-child{border-bottom:0}
+  .fit-row.head{padding:13px 30px;background:var(--bg-soft);font-size:12.5px;font-weight:700;color:var(--ink-3);letter-spacing:.04em}
+  .fit-task{font-size:16px;font-weight:700;line-height:1.45}
+  .fit-task small{display:block;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:3px;letter-spacing:.06em}
+  .fit ul,.group ul,.dlg ul.list{list-style:none}
+  .fit li,.group li,.dlg ul.list li{position:relative;padding-left:14px;font-size:15px;color:var(--ink-2);margin:3px 0}
+  .fit li::before,.group li::before,.dlg ul.list li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--ink-3)}
+  .fit li b{color:var(--ink);font-weight:700}
+  .fit-links{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+  .fit-links a{font-size:13.5px;font-weight:600;color:var(--accent);white-space:nowrap}
+  .fit-links a:hover{text-decoration:underline}
+
+  /* case cards */
+  .cgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+  .ccard{grid-column:span 2;text-align:left;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+     padding:24px;cursor:pointer;display:flex;flex-direction:column;transition:.18s}
+  .ccard.big{grid-column:span 3;padding:28px}
+  .ccard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+  .ccard .meta{font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.02em}
+  .ccard h3{font-size:18.5px;letter-spacing:-.02em;line-height:1.38;margin:6px 0 10px}
+  .ccard.big h3{font-size:22px}
+  .ccard p{font-size:14.5px;color:var(--ink-2);flex:1;text-wrap:pretty}
+  .cstat{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .cstat b{font-size:24px;font-weight:800;color:var(--accent);letter-spacing:-.02em;line-height:1.1}
+  .cstat span{font-size:13px;color:var(--ink-3)}
+  .cstat em{font-style:normal;margin-left:auto;font-size:13.5px;font-weight:600;color:var(--accent);white-space:nowrap}
+
+  /* project cards */
+  .pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .pgrid.three{grid-template-columns:repeat(3,1fr)}
+  .how{margin-top:28px}
+  .how-title{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--ink-3);margin-bottom:10px}
+  .how .step{background:var(--card)}
+  .how .step span{color:var(--accent)}
+  .pgrid.three .pcard h3{font-size:20px}
+  .pcard{text-align:left;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+     cursor:pointer;display:flex;flex-direction:column;transition:.18s;padding:0}
+  .pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .pcard .cover{aspect-ratio:16/9;overflow:hidden;background:var(--bg-soft);border-bottom:1px solid var(--line)}
+  .pcard .cover img{width:100%;height:100%;object-fit:cover;object-position:top left}
+  .pcard .body{padding:24px 26px;display:flex;flex-direction:column;flex:1}
+  .pcard .meta{font-size:12.5px;color:var(--ink-3)}
+  .pcard h3{font-size:22px;letter-spacing:-.02em;margin:4px 0 2px}
+  .pcard .sub{font-size:14.5px;color:var(--ink-2)}
+  .pcard p{font-size:14.5px;color:var(--ink-2);margin-top:12px;flex:1;text-wrap:pretty}
+  .pcard .tag-row{margin:16px 0 0}
+  .pcard .go{margin-top:16px;font-size:13.5px;font-weight:600;color:var(--accent)}
+
+  /* dialog (page-in-page) */
+  .dlg{border:0;padding:24px;background:transparent;width:100%;height:100%;max-width:none;max-height:none;color:var(--ink)}
+  .dlg::backdrop{background:rgba(8,10,14,.62);backdrop-filter:blur(2px)}
+  .dlg-in{max-width:1020px;max-height:calc(100dvh - 48px);margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;
+     box-shadow:0 24px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
+  .dlg-bar{flex:none;display:flex;justify-content:flex-end;padding:12px 14px 0}
+  .dlg-x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg-soft);color:var(--ink-2);font-size:15px;cursor:pointer}
+  .dlg-x:hover{color:var(--ink)}
+  .dlg-body{overflow:auto;flex:1;overscroll-behavior:contain}
+
+  /* case detail */
+  .case-head{padding:4px 36px 0}
+  .case-head .meta{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.02em}
+  .case-head h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.025em;margin-top:6px;line-height:1.3}
+  .case-body{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;padding:28px 36px 36px;align-items:start}
+  .steps{list-style:none;counter-reset:s}
+  .steps li{position:relative;padding:0 0 20px 44px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;
+     background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .steps li::after{content:"";position:absolute;left:13.5px;top:34px;bottom:6px;width:1px;background:var(--line)}
+  .steps li:last-child{padding-bottom:0}
+  .steps li:last-child::after{display:none}
+  .steps b{display:block;font-size:14px;color:var(--ink);padding-top:3px;margin-bottom:2px}
+  .steps p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
+  .viz{background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+  .viz-title{font-size:13px;font-weight:700;color:var(--ink-3);letter-spacing:.02em}
+  .opt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .opt.pick{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .opt h4{font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .opt h4 em{font-style:normal;font-size:12px;font-weight:700;color:var(--bg);background:var(--accent);padding:2px 9px;border-radius:999px;white-space:nowrap}
+  .opt p{font-size:13.5px;color:var(--ink-2);margin-top:4px}
+  .meter{display:flex;height:16px;border-radius:6px;overflow:hidden;border:1px solid var(--line);margin-top:12px;background:var(--bg)}
+  .meter .use{background:var(--accent)}
+  .meter .waste{flex:1;background:repeating-linear-gradient(45deg,var(--warn) 0 3px,transparent 3px 7px);opacity:.75}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink-3);margin-top:8px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--accent)}
+  .legend i.w{background:repeating-linear-gradient(45deg,var(--warn) 0 2px,transparent 2px 4px)}
+  .viz-note{font-size:12px;color:var(--ink-3)}
+  .viz-result{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .viz-result b{font-size:30px;font-weight:800;letter-spacing:-.03em;color:var(--accent);line-height:1.1}
+  .viz-result span{font-size:14px;color:var(--ink-2)}
+  .vstats{border-top:1px solid var(--line);padding-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+  .vstats b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.2}
+  .vstats span{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+  .chips{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+  .chip{aspect-ratio:1;border-radius:10px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+     font-size:12.5px;font-weight:700;color:var(--ink-3)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink-2)}
+  .tags.on span{border-color:var(--accent);color:var(--ink)}
+  .arrow{text-align:center;font-size:13px;font-weight:600;color:var(--ink-3)}
+  .pkgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pkg{background:var(--card);border:1px solid var(--accent);border-radius:12px;padding:14px 16px;box-shadow:0 0 0 3px var(--accent-soft)}
+  .pkg h4{font-size:14.5px;line-height:1.35}
+  .pkg p{font-size:13px;color:var(--ink-2);margin-top:6px;line-height:1.5}
+  .pipe{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .pipe li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .pipe li b{font-size:13px;color:var(--accent);font-weight:800}
+  .pipe li span{font-size:14px;color:var(--ink-2);line-height:1.45}
+  .pipe li span strong{color:var(--ink)}
+
+  /* experience */
+  .xp{display:grid;grid-template-columns:240px 1fr;gap:40px;padding:36px 0;border-bottom:1px solid var(--line)}
+  .xp:first-of-type{padding-top:0}
+  .xp:last-child{border-bottom:0;padding-bottom:0}
+  .xp-side .co{font-size:21px;font-weight:800;letter-spacing:-.02em}
+  .xp-side .role{color:var(--ink-2);font-size:14.5px;margin-top:4px}
+  .xp-side .date{color:var(--ink-3);font-size:14px;margin-top:10px}
+  .highlights{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:22px}
+  .hl{background:var(--accent-soft);border-radius:12px;padding:14px 16px;font-size:14.5px;font-weight:600;color:var(--ink)}
+  .groups{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 32px}
+  .group h4{font-size:14px;color:var(--ink);margin-bottom:8px;font-weight:700}
+  .group li{font-size:14.5px;margin:4px 0}
+
+  /* project detail */
+  .proj-top{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-bottom:1px solid var(--line)}
+  .proj-info{padding:8px 40px 36px}
+  .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+  .tag{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--bg-soft);color:var(--ink-2);border:1px solid var(--line)}
+  .proj-info .meta{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:12px}
+  .proj-info h3{font-size:28px;letter-spacing:-.025em}
+  .proj-info .sub{color:var(--ink-2);margin-top:6px}
+  .proj-info dl{margin-top:26px}
+  .proj-info dt{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:4px}
+  .proj-info dd{font-size:15px;color:var(--ink-2);margin-bottom:18px;text-wrap:pretty}
+  .proj-info dd:last-child{margin-bottom:0}
+  .proj-hero{background:var(--bg-soft);padding:32px;display:flex;align-items:center;border-left:1px solid var(--line)}
+  .shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in;background:#fff}
+  .shot img{width:100%}
+  .proj-flow{padding:28px 40px 0}
+  .proj-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:28px 40px 40px}
+  .proj-gallery figcaption{font-size:13.5px;color:var(--ink-2);margin-top:10px}
+  .proj-gallery figcaption b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .step{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+  .step span{font-size:12px;font-weight:700;color:var(--ink-3)}
+  .step p{font-size:14px;font-weight:600;margin-top:4px;line-height:1.45}
+  .note{font-size:12.5px;color:var(--ink-3);padding:0 40px 32px;margin-top:-16px}
+
+  /* skills */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px}
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .sk h4{font-size:19px;margin-bottom:6px}
+  .sk p{font-size:15px;color:var(--ink-2);margin-bottom:22px}
+  .logos{display:flex;flex-wrap:wrap;gap:18px}
+  .logo-item{width:64px;text-align:center}
+  .logo-tile{width:64px;height:64px;border-radius:16px;background:#fff;border:1px solid #e6e8ec;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(16,24,40,.06)}
+  .logo-tile img{width:34px;height:34px}
+  .logo-tile.txt{font-size:18px;font-weight:800;letter-spacing:-.02em}
+  .logo-item span{display:block;font-size:12px;color:var(--ink-2);margin-top:8px;line-height:1.3}
+
+  /* reports */
+  .reports{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .rep{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.18s}
+  .rep:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .rep .cover{aspect-ratio:3/4;background:var(--bg-soft);overflow:hidden;border-bottom:1px solid var(--line);cursor:zoom-in}
+  .rep .cover img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .rep .cover.wide img{object-fit:contain;object-position:center;background:#333d51}
+  .rep .body{padding:18px;display:flex;flex-direction:column;flex:1}
+  .rep .meta{font-size:12.5px;color:var(--ink-3)}
+  .rep h3{font-size:17px;margin:4px 0 8px;letter-spacing:-.01em}
+  .rep p{font-size:14px;color:var(--ink-2);flex:1;text-wrap:balance}
+  .rep .actions{display:flex;gap:8px;margin-top:16px}
+  .rep .actions a{flex:1;text-align:center;font-size:13.5px;font-weight:600;padding:9px 0;border-radius:10px;border:1px solid var(--line)}
+  .rep .actions a.dl{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+  /* profile */
+  .profile{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card h3{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+  .row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0;padding-bottom:0}
+  .row .d{font-size:13px;color:var(--ink-3);padding-top:1px}
+  .row .t{font-size:15px;font-weight:600;line-height:1.45}
+  .row .t small{display:block;font-size:13px;font-weight:400;color:var(--ink-2);margin-top:3px}
+
+  /* contact */
+  footer{padding:88px 0 56px;border-top:1px solid var(--line);text-align:center}
+  footer p{color:var(--ink-2);font-size:17px;font-weight:600}
+  footer .btn{margin-top:26px}
+  footer small{display:block;margin-top:48px;color:var(--ink-3);font-size:13px}
+  footer small.made{margin-top:6px}
+
+  /* lightbox */
+  .lb{border:0;padding:24px;background:transparent;width:100%;height:100%;max-width:none;max-height:none;cursor:zoom-out}
+  .lb[open]{display:flex;align-items:center;justify-content:center}
+  .lb::backdrop{background:rgba(8,10,14,.86)}
+  .lb img{max-width:min(1400px,100%);max-height:92vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:960px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px}
+    .photo{max-width:220px;order:-1}
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .fit-row{grid-template-columns:1fr;gap:10px}
+    .fit-row.head{display:none}
+    .fit-links{flex-direction:row;justify-content:flex-start;gap:16px}
+    .cgrid{grid-template-columns:repeat(2,1fr)}
+    .ccard,.ccard.big{grid-column:auto}
+    .pgrid,.pgrid.three{grid-template-columns:1fr}
+    .case-body{grid-template-columns:1fr}
+    .xp{grid-template-columns:1fr;gap:18px}
+    .proj-top{grid-template-columns:1fr}
+    .proj-hero{border-left:0;border-top:1px solid var(--line)}
+    .proj-gallery{grid-template-columns:1fr}
+    .flow{grid-template-columns:repeat(2,1fr)}
+    .skills{grid-template-columns:1fr}
+    .reports{grid-template-columns:repeat(2,1fr)}
+    .profile{grid-template-columns:1fr}
+    .nav ul{display:none}
+    .view-btn{margin-left:0}
+  }
+  @media (max-width:560px){
+    .br-d{display:none}
+    .wrap{padding:0 16px}
+    .hero{padding:52px 0 56px}
+    section.block{padding:64px 0}
+    .kpi{padding:16px}
+    .kpi b{font-size:25px}
+    .fit-row{padding:20px 22px}
+    .cgrid{grid-template-columns:1fr}
+    .ccard,.ccard.big{padding:22px}
+    .dlg{padding:0}
+    .dlg-in{max-height:100dvh;height:100dvh;border-radius:0;border:0}
+    .case-head{padding:0 22px}
+    .case-body{padding:22px 22px 30px;gap:26px}
+    .viz{padding:18px}
+    .pkgs{grid-template-columns:1fr}
+    .highlights,.groups{grid-template-columns:1fr}
+    .proj-info{padding:0 22px 26px}
+    .proj-hero{padding:20px}
+    .proj-flow{padding:22px 22px 0}
+    .proj-gallery{padding:22px}
+    .note{padding:0 22px 26px}
+    .reports{grid-template-columns:1fr}
+    .row{grid-template-columns:96px 1fr;gap:12px}
+    .card{padding:22px}
+  }
+
+  /* 모바일로 보기 (PC에서 강제 모바일 레이아웃) */
+  html.m{background:var(--bg-soft)}
+  html.m body{max-width:430px;margin:0 auto;box-shadow:0 0 0 1px var(--line),0 20px 60px rgba(16,24,40,.12);min-height:100vh}
+  html.m .hero .wrap{grid-template-columns:1fr;gap:40px}
+  html.m .photo{max-width:220px;order:-1}
+  html.m .kpis{grid-template-columns:repeat(2,1fr)}
+  html.m .kpi{padding:16px}
+  html.m .kpi b{font-size:25px}
+  html.m .fit-row{grid-template-columns:1fr;gap:10px;padding:20px 22px}
+  html.m .fit-row.head{display:none}
+  html.m .fit-links{flex-direction:row;justify-content:flex-start;gap:16px}
+  html.m .cgrid{grid-template-columns:1fr}
+  html.m .ccard,html.m .ccard.big{grid-column:auto;padding:22px}
+  html.m .pgrid,html.m .pgrid.three{grid-template-columns:1fr}
+  html.m .dlg-in{max-width:430px}
+  html.m .case-head{padding:0 22px}
+  html.m .case-body{grid-template-columns:1fr;padding:22px 22px 30px;gap:26px}
+  html.m .viz{padding:18px}
+  html.m .pkgs{grid-template-columns:1fr}
+  html.m .xp{grid-template-columns:1fr;gap:18px}
+  html.m .highlights,html.m .groups{grid-template-columns:1fr}
+  html.m .proj-top{grid-template-columns:1fr}
+  html.m .proj-hero{border-left:0;border-top:1px solid var(--line);padding:20px}
+  html.m .proj-info{padding:0 22px 26px}
+  html.m .proj-flow{padding:22px 22px 0}
+  html.m .proj-gallery{grid-template-columns:1fr;padding:22px}
+  html.m .note{padding:0 22px 26px}
+  html.m .flow{grid-template-columns:repeat(2,1fr)}
+  html.m .skills{grid-template-columns:1fr}
+  html.m .reports{grid-template-columns:1fr}
+  html.m .profile{grid-template-columns:1fr}
+  html.m .row{grid-template-columns:96px 1fr;gap:12px}
+  html.m .card{padding:22px}
+  html.m .nav ul{display:none}
+  html.m .view-btn{margin-left:0}
+  html.m .br-d{display:none}
+  html.m .wrap{padding:0 16px}
+  html.m .hero{padding:52px 0 56px}
+  html.m section.block{padding:64px 0}
+  html.m .hero h1{font-size:32px}
+  html.m .sec-head h2{font-size:26px}
+  html.m .hero-name{font-size:28px}
+
+  /* noaats 추가 */
+  .ledger{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ledger .opt h4{font-size:14px}
+  .ledger .opt p{font-size:13px}
+  .rows{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+  .rows i{display:block;height:9px;border-radius:4px;background:var(--line)}
+  .rows i.miss{background:repeating-linear-gradient(45deg,var(--warn) 0 3px,transparent 3px 7px);opacity:.8}
+  .rows i.ok{background:var(--accent);opacity:.55}
+  .rep-group{font-size:14px;font-weight:700;color:var(--ink);margin:0 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .rep-group span{font-size:13px;font-weight:500;color:var(--ink-3)}
+  .reports + .rep-group{margin-top:40px}
+  .fixed{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">강민석의 포트폴리오</a>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#fit">Fit</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#reports">Reports</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#profile">Profile</a></li>
+      </ul>
+      <button class="view-btn" id="viewBtn" type="button">모바일로 보기</button>
+      <button class="theme-btn" id="themeBtn" aria-label="테마 전환">◐</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Business Analyst · 노아에이티에스 컨설턴트(BA)</span>
+        <div class="hero-name">강민석 <span>Minseok Kang</span></div>
+        <h1>고객의 업무를 이해하고<br><em>정확한 시스템</em>으로 설계하는 BA</h1>
+        <p class="lead">메가존클라우드와 인터엑스에서 B2B 영업을 하며,<br class="br-d"> 고객의 업무를 먼저 분석하고 문제를 정의한 뒤 해결 구조를 설계해 왔습니다.<br class="br-d"> 판단 기준과 데이터 출처를 직접 정하고, 결과는 원본 데이터와 대조해 바로잡았습니다.</p>
+        <div class="hero-meta">
+          <a class="btn primary" href="#cases">사례 보기</a>
+          <a class="btn" href="mailto:kms2086@gmail.com">✉ kms2086@gmail.com</a>
+        </div>
+      </div>
+      <div class="photo"><img src="../assets/img/profile.jpg" alt="강민석 프로필 사진"></div>
+    </div>
+    <div class="wrap kpi-wrap">
+      <div class="kpis">
+        <a class="kpi reveal" href="#case-a"><b>465곳</b><strong>게임사 평가 모델 설계</strong><span>평가 기준·데이터 출처 설계 후 공식 데이터로 검증</span></a>
+        <a class="kpi reveal" href="#case-c"><b>약 10%</b><strong>고객 비용 절감</strong><span>고객의 게임·과금 구조 분석 후 맞춤 제안</span></a>
+        <a class="kpi reveal" href="#case-d"><b>6건</b><strong>누락된 미수채권 발견</strong><span>거래처원장 엑셀 전수 대조 · 4건 회수</span></a>
+        <a class="kpi reveal" href="#reports"><b>4편</b><strong>기업 분석 자료</strong><span>사업보고서·재무제표 기반 · 투자자산운용사</span></a>
+      </div>
+      <div class="how reveal">
+        <div class="how-title">HOW I WORK</div>
+        <div class="flow">
+          <div class="step"><span>01 · 업무 분석</span><p>현행 방식과 데이터를 먼저 파악</p></div>
+          <div class="step"><span>02 · 기준·구조 설계</span><p>판단 기준, 데이터 출처, 핵심 기능 정의</p></div>
+          <div class="step"><span>03 · 데이터로 검증</span><p>결과를 원본·공식 데이터와 대조</p></div>
+          <div class="step"><span>04 · 쓰면서 개선</span><p>사용하는 사람의 불편을 다시 반영</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIT -->
+  <section class="block soft" id="fit">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">01 — FIT</div><h2>컨설턴트(BA) 직무와 관련 경험</h2>
+        <p>채용공고의 담당업무·핵심역량·우대사항을 기준으로 관련 경험을 정리했습니다.</p></div>
+      <div class="fit reveal">
+        <div class="fit-row head"><div>담당업무 · 역량 · 우대사항</div><div>관련 경험</div><div style="text-align:right">자세히</div></div>
+        <div class="fit-row">
+          <div class="fit-task"><small>ANALYZE · DESIGN</small>업무·데이터 분석 및 To-Be 설계</div>
+          <ul>
+            <li>기존 노션 지원 관리 방식을 분석해 핵심 기능을 정하고 구직 플래너 웹앱 설계·제작</li>
+            <li>영업 대상 평가 기준(5개 항목·100점) 설계, 값마다 데이터 출처를 정하고 AI와 역할 분리</li>
+            <li>계약 전 과정을 단계별로 문서화하고 병목 구간을 진단해 개선안 발표</li>
+          </ul>
+          <div class="fit-links"><a href="#case-b">사례 B →</a><a href="#case-a">사례 A →</a><a href="#proj-jobplanner">구직 플래너 →</a><a href="#proj-planner">세일즈 플래너 →</a></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-task"><small>VERIFY</small>업무 시나리오 검증 · 데이터 검증·대사</div>
+          <ul>
+            <li>채권팀 미수 목록과 거래처원장을 <b>엑셀로 전수 대조</b>해 목록에서 빠진 미수채권 <b>6건</b> 발견</li>
+            <li>AI가 낸 매출·직원 수를 DART 공시·국민연금 데이터와 대조해 <b>오류 2종</b>(규모 분류·회사명 불일치) 수정</li>
+          </ul>
+          <div class="fit-links"><a href="#case-d">사례 D →</a><a href="#case-a">사례 A →</a></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-task"><small>COMMUNICATE</small>현업 요건 정리 · 고객·개발 간 조율</div>
+          <ul>
+            <li>고객 미팅 <b>30건 이상</b> 동행, 요구사항과 Pain Point를 회의록으로 정리해 내부 공유</li>
+            <li>인바운드 문의 <b>20건 이상</b> 응대하며 도입 목적·기존 설비·데이터 유무부터 확인</li>
+            <li>공모전 준비 때 담당 팀별로 적용 사례·성과 자료를 항목별로 요청·취합해 신청서 작성</li>
+          </ul>
+          <div class="fit-links"><a href="#experience">경력 →</a></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-task"><small>AI</small>AI 도구를 활용한 설계·개발·검증</div>
+          <ul>
+            <li>클로드 코드(CLI)로 리드 스코어링 대시보드·구직 플래너·세일즈 플래너 구현</li>
+            <li>공고 링크·캡처를 올리면 AI가 마감일과 문항을 정리하는 기능 설계</li>
+            <li>Claude API를 연동한 학습용 웹앱을 만들어 AWS 자격증 <b>2종</b> 취득</li>
+          </ul>
+          <div class="fit-links"><a href="#projects">프로젝트 →</a></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-task"><small>자격요건 · 우대사항</small>금융상품·회계 이해 · 상경 전공 · 관련 자격</div>
+          <ul>
+            <li>경제금융전공 졸업, <b>투자자산운용사</b> 취득</li>
+            <li>SURI에서 사업보고서·재무제표로 매출·이익을 추정하고 목표주가를 산출한 리포트 작성</li>
+          </ul>
+          <div class="fit-links"><a href="#reports">리포트 →</a></div>
+        </div>
+        <div class="fit-row">
+          <div class="fit-task"><small>우대사항</small>엑셀로 자료를 맞춰 본 경험</div>
+          <ul>
+            <li>100곳 넘는 고객사의 청구·입금 내역을 엑셀로 정리해 미수 목록과 대조</li>
+            <li>리포트 작성 시 IR·사업보고서 수치를 엑셀로 정리해 지역별 매출·비용 추정</li>
+          </ul>
+          <div class="fit-links"><a href="#case-d">사례 D →</a><a href="#reports">리포트 →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="block" id="cases">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">02 — CASES</div><h2>대표 사례</h2>
+        <p>현행 분석 → 문제 정의 → 설계 → 검증 순서로 정리했습니다. 카드를 누르면 자세한 내용을 볼 수 있습니다.</p></div>
+      <div class="cgrid">
+        <button class="ccard big reveal" type="button" data-open="case-a">
+          <span class="meta">CASE A · 메가존클라우드 재직 중 개인 프로젝트 · 2026</span>
+          <h3>AI가 낸 값을 공식 데이터로 검증한 영업 도구</h3>
+          <p>모든 판단을 AI에 맡겼던 도구의 결과를 실제 기업 정보와 대조하고, 값마다 공시·고용 데이터 출처를 붙여 다시 설계했습니다.</p>
+          <span class="cstat"><b>465곳</b><span>게임사 점수화 · 오류 2종 수정</span><em>자세히 →</em></span>
+        </button>
+        <button class="ccard big reveal" type="button" data-open="case-b">
+          <span class="meta">CASE B · 개인 프로젝트 · 2026</span>
+          <h3>기존 업무 방식을 분석해 설계한 구직 플래너</h3>
+          <p>함께 쓰던 노션 지원 기록을 분석해 핵심 기능을 정하고, 같이 쓰며 나온 불편을 기능으로 옮겼습니다.</p>
+          <span class="cstat"><b>노션 → 앱</b><span>기존 기록 이관 · AI 공고 정리</span><em>자세히 →</em></span>
+        </button>
+        <button class="ccard big reveal" type="button" data-open="case-c">
+          <span class="meta">CASE C · 메가존클라우드 · 2026</span>
+          <h3>고객의 게임을 이해해 찾은 맞춤 할인</h3>
+          <p>출시를 앞둬 사용량을 예측하기 어려운 고객에게, 사용량 약정 없이 기간만 약정하는 할인 프로그램을 제안했습니다.</p>
+          <span class="cstat"><b>약 10%</b><span>서비스 변경 없이 비용 절감</span><em>자세히 →</em></span>
+        </button>
+        <button class="ccard big reveal" type="button" data-open="case-d">
+          <span class="meta">CASE D · 메가존클라우드 · 2026</span>
+          <h3>장부를 직접 대조해 찾은 누락 채권</h3>
+          <p>채권팀 목록과 거래처원장의 금액이 다른 것을 보고, 목록이 아닌 원장을 기준으로 전 고객사의 청구·입금 내역을 대조했습니다.</p>
+          <span class="cstat"><b>6건 발견</b><span>그중 4건 회수</span><em>자세히 →</em></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPORTS -->
+  <section class="block soft" id="reports">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">03 — REPORTS</div><h2>기업 분석 자료</h2>
+        <p>대학생연합가치투자동아리 SURI에서 사업보고서와 재무제표를 바탕으로 직접 작성했습니다.<br class="br-d"> 표지를 누르면 크게 볼 수 있고, 보기를 누르면 PDF 전문이 열립니다.</p></div>
+      <div class="rep-group">SURI 활동 <span>기업 분석 리포트 · 실전 투자 모임 발표</span></div>
+      <div class="reports">
+        <article class="rep reveal">
+          <div class="cover" data-full="img/cover-shiftup.jpg"><img src="img/cover-shiftup.jpg" alt="시프트업 리포트"></div>
+          <div class="body"><div class="meta">기업 분석 · 2025.08 · 14p</div><h3>시프트업</h3>
+            <p>니케 단일 IP 의존을 스텔라 블레이드가 덜어 낸 구조와 차기 파이프라인, 2027년 실적 기준 목표주가를 분석.</p>
+            <div class="actions"><a class="dl" href="reports/shiftup.pdf" target="_blank" rel="noopener">보기</a></div></div>
+        </article>
+        <article class="rep reveal">
+          <div class="cover" data-full="img/cover-hanatour.jpg"><img src="img/cover-hanatour.jpg" alt="하나투어 리포트"></div>
+          <div class="body"><div class="meta">기업 분석 · 2025.05 · 25p</div><h3>하나투어</h3>
+            <p>팬데믹 이후 여행업 구조 재편의 수혜와 여행 수요 반등, 수익성 개선 요인을 분석.</p>
+            <div class="actions"><a class="dl" href="reports/hanatour.pdf" target="_blank" rel="noopener">보기</a></div></div>
+        </article>
+        <article class="rep reveal">
+          <div class="cover" data-full="img/cover-silicon2.jpg"><img src="img/cover-silicon2.jpg" alt="실리콘투 리포트"></div>
+          <div class="body"><div class="meta">기업 분석 · 2024 · 28p</div><h3>실리콘투</h3>
+            <p>K-뷰티 글로벌 유통 플랫폼의 사업 구조와 성장 동력을 분석.</p>
+            <div class="actions"><a class="dl" href="../assets/reports/silicon2.pdf" target="_blank" rel="noopener">보기</a></div></div>
+        </article>
+        <article class="rep reveal">
+          <div class="cover" data-full="img/cover-orion.jpg"><img src="img/cover-orion.jpg" alt="오리온 기업 분석 발표 자료"></div>
+          <div class="body"><div class="meta">소비재 · 2025.02 · 15p</div><h3>오리온</h3>
+            <p>중국·베트남·러시아 등 해외 법인의 성장과 국가별 매출·비용 추정으로 목표주가를 산출.</p>
+            <div class="actions"><a class="dl" href="reports/orion.pdf" target="_blank" rel="noopener">보기</a></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">04 — PROJECTS</div><h2>기획·설계한 도구</h2>
+        <p>업무에서 필요했던 도구를 현행 방식 분석부터 직접 기획·설계하고 클로드 코드로 구현했습니다. 카드를 누르면 화면과 설명을 볼 수 있습니다.</p></div>
+      <div class="pgrid three">
+        <button class="pcard reveal" type="button" data-open="proj-pulse">
+          <span class="cover"><img src="../assets/img/crawler-dir.jpg" alt="리드 스코어링 대시보드 화면"></span>
+          <span class="body">
+            <span class="meta">2026.05 – 06 · 개인 프로젝트</span>
+            <h3>리드 스코어링 대시보드</h3>
+            <span class="sub">게임사 영업 대상 선별 도구</span>
+            <p>흩어진 게임사 소식과 공시·고용 데이터를 한곳에 모아, 게임사 465곳을 0~100점으로 평가하고 우선 접촉 대상을 고르는 도구입니다.</p>
+            <span class="tag-row"><span class="tag">Python · Flask</span><span class="tag">DART Open API</span><span class="tag">국민연금 API</span></span>
+            <span class="go">자세히 보기 →</span>
+          </span>
+        </button>
+        <button class="pcard reveal" type="button" data-open="proj-jobplanner">
+          <span class="cover"><img src="img/jobplanner-cal.jpg" alt="구직 플래너 달력 화면"></span>
+          <span class="body">
+            <span class="meta">2026.11 · 개인 프로젝트</span>
+            <h3>구직 플래너</h3>
+            <span class="sub">공고·마감·자기소개서 관리 웹앱</span>
+            <p>함께 쓰던 노션 지원 기록을 분석해 핵심 기능을 정하고, 공고 링크나 캡처를 올리면 AI가 마감일과 문항을 정리하도록 만들었습니다.</p>
+            <span class="tag-row"><span class="tag">HTML · JavaScript</span><span class="tag">Google Apps Script</span><span class="tag">Claude API</span></span>
+            <span class="go">자세히 보기 →</span>
+          </span>
+        </button>
+        <button class="pcard reveal" type="button" data-open="proj-planner">
+          <span class="cover"><img src="../assets/img/planner-today.jpg" alt="세일즈 플래너 오늘 화면"></span>
+          <span class="body">
+            <span class="meta">2026.06 · 메가존클라우드 재직 중 개인 업무용</span>
+            <h3>세일즈 플래너</h3>
+            <span class="sub">업무 일정 + 계약 진행 관리 웹앱</span>
+            <p>매일 쓰는 일정 관리를 중심에 두고, 회신이 필요한 업무와 빠뜨리기 쉬운 계약 단계를 알려 주는 기능을 더했습니다.</p>
+            <span class="tag-row"><span class="tag">HTML · JavaScript</span><span class="tag">localStorage</span><span class="tag">클로드 코드 (CLI)</span></span>
+            <span class="go">자세히 보기 →</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">05 — EXPERIENCE</div><h2>경력</h2></div>
+
+      <article class="xp reveal">
+        <div class="xp-side">
+          <div class="co">메가존클라우드</div>
+          <div class="role">Game 2 · 세일즈 매니저</div>
+          <div class="date">2026.03 – 2026.07</div>
+        </div>
+        <div>
+          <div class="highlights">
+            <div class="hl">게임사 어카운트 160개 관리 · 활성 과금고객 60개 담당</div>
+            <div class="hl">계약 6건 클로징 · 업셀 약 2,400만 원</div>
+            <div class="hl">게임사 120여 곳 리스트업 · 아웃바운드 리드 발굴</div>
+            <div class="hl">AWS 자격증 2종 취득 (CCP · AIF)</div>
+          </div>
+          <div class="groups">
+            <div class="group"><h4>어카운트 관리 및 계약</h4><ul>
+              <li>신규·갱신 계약 6건 클로징 (제안부터 날인·정산까지 전 과정 수행)</li>
+              <li>고객사 과금 구조 분석 기반 비용 최적화 상품 제안</li>
+              <li>보안사고 발생 시 고객 커뮤니케이션 및 대응 주도, 미수채권 회수 등 사후 관리</li></ul></div>
+            <div class="group"><h4>신규 고객 발굴</h4><ul>
+              <li>게임사 120여 곳 아웃바운드 컨택, 고객별 니즈·현황 기록으로 후속 관리</li>
+              <li>인디게임 행사 참여를 통한 신규 리드 확보 및 CRM(SFDC) 관리</li></ul></div>
+            <div class="group"><h4>사업·행사 운영</h4><ul>
+              <li>정부 지원사업(게임더하기) 운영: 디렉토리북 제작, 실무 진행</li>
+              <li>부산 게임 행사(BIC) 스폰서십 및 행사 준비, 참가사 DB 구축</li>
+              <li>게임사 대상 제안서 및 서비스 브로셔 제작</li></ul></div>
+            <div class="group"><h4>업무 효율화</h4><ul>
+              <li>계약 프로세스 문서화·병목 분석, 자동화 방안을 팀 워크숍에서 발표</li>
+              <li>계약·일정 관리용 세일즈 플래너 직접 제작</li>
+              <li>"클라우드 &amp; AI 개론" 사내 발표</li></ul></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="xp reveal">
+        <div class="xp-side">
+          <div class="co">인터엑스</div>
+          <div class="role">AM사업개발팀 · 인턴매니저</div>
+          <div class="date">2025.07 – 2025.12</div>
+        </div>
+        <div>
+          <div class="highlights">
+            <div class="hl">제조AI 솔루션 공모전 참가 실무 총괄</div>
+            <div class="hl">고객·파트너 미팅 30건+ 동행 · 사업 연계 5건</div>
+            <div class="hl">콜드콜 50건+ → 사업설명회 참여 11개사 확보</div>
+            <div class="hl">인바운드 20건+ → 세일즈 기회 3건 전환</div>
+          </div>
+          <div class="groups">
+            <div class="group"><h4>세일즈 캠페인 지원</h4><ul>
+              <li>참가 기업 153개 중 최종 10개 선정까지 공모전 준비 전 과정 담당 (발표 제외)</li>
+              <li>평가 기준 정리, 자료 취합·검토, 담당자 커뮤니케이션, 일정 관리</li></ul></div>
+            <div class="group"><h4>시장 조사 및 기회 발굴</h4><ul>
+              <li>미팅 요구사항·Pain Point 정리 및 회의록 작성, 내부 공유</li>
+              <li>리드 전환, 발표자료 제작, 계약서 날인·송부 등 실무</li></ul></div>
+            <div class="group"><h4>마케팅 협업</h4><ul>
+              <li>전시회 부스 운영 및 방문객 대상 솔루션 설명</li>
+              <li>강원후평 AX Meet-Up 운영, 부스·자료 준비 및 현장 운영</li></ul></div>
+            <div class="group"><h4>영업 업무 효율화</h4><ul>
+              <li>스마트팩토리 수준 자가진단 챗봇 제작 및 고객사 배포</li>
+              <li>Python 크롤링 기반 잠재 고객·파트너 리드 DB 구축</li>
+              <li>고객사 방문 체크리스트 템플릿화 및 팀 내 실사용</li>
+              <li>코오롱베니트 Nutanix 플랫폼과의 AI 협업 검토용 솔루션 소개 발표</li></ul></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">06 — SKILLS</div><h2>사용할 수 있는 도구</h2></div>
+      <div class="skills">
+        <div class="card sk reveal"><h4>생성형 AI</h4><p>CLI·앱 기반 바이브 코딩 및 세일즈 데이터 분석</p>
+          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/claude.svg" alt="Claude"></div><span>Claude</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/openai.svg" alt="ChatGPT"></div><span>ChatGPT</span></div></div></div>
+        <div class="card sk reveal"><h4>CRM &amp; ERP</h4><p>고객·리드 관리 및 영업활동·업무 데이터 관리</p>
+          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/salesforce.svg" alt="Salesforce"></div><span>Salesforce</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#0f4c81">SP</div><span>Salespoint</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#1d6fd8">AM</div><span>Amaranth</span></div></div></div>
+        <div class="card sk reveal"><h4>협업 &amp; 생산성</h4><p>업무 일정, 프로젝트 관리 등 커뮤니케이션</p>
+          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/slack.svg" alt="Slack"></div><span>Slack</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/notion.svg" alt="Notion"></div><span>Notion</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/obsidian.svg" alt="Obsidian"></div><span>Obsidian</span></div></div></div>
+        <div class="card sk reveal"><h4>OA</h4><p>제안서, 발표자료 등 실무 문서 작성</p>
+          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/excel.svg" alt="Excel"></div><span>Excel</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/word.svg" alt="Word"></div><span>Word</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/powerpoint.svg" alt="PowerPoint"></div><span>PowerPoint</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#1a73e8">한</div><span>한글</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/google.svg" alt="Google Workspace"></div><span>Google Workspace</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="block soft" id="profile">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">07 — PROFILE</div><h2>학력 · 활동 · 자격</h2></div>
+      <div class="profile">
+        <div class="card reveal">
+          <h3>EDUCATION · 학력</h3>
+          <div class="row"><div class="d">2019.03 – 2025.08</div><div class="t">강남대학교 경제금융전공<small>졸업 · 학점 3.57 / 4.5</small></div></div>
+          <div class="row"><div class="d">2015.03 – 2018.02</div><div class="t">상문고등학교<small>인문계열 졸업</small></div></div>
+        </div>
+        <div class="card reveal">
+          <h3>ACTIVITY · 활동</h3>
+          <div class="row"><div class="d">2024.09 – 2025.12</div><div class="t">대학생연합가치투자동아리 SURI<small>가치투자 기반 기업·산업 분석 · 90~100명 규모 동아리 운영진</small></div></div>
+          <div class="row"><div class="d">2025.03 – 2025.06</div><div class="t">SENSE 시사토론 스터디<small>시황 점검·주요 이슈 분석 및 토론 (주 4회, 기사 5건 스크랩)</small></div></div>
+          <div class="row"><div class="d">2020.03 – 2022.05</div><div class="t">강남대학교 타키온즈<small>야구동아리 회장 · 사회인 야구 리그 참여 및 정기 연습 주도</small></div></div>
+        </div>
+        <div class="card reveal">
+          <h3>CERTIFICATE · 자격 · 어학</h3>
+          <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified AI Practitioner</div></div>
+          <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified Cloud Practitioner</div></div>
+          <div class="row"><div class="d">2024.12</div><div class="t">OPIc IH</div></div>
+          <div class="row"><div class="d">2024.06</div><div class="t">투자자산운용사</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p>강민석 · Minseok Kang</p>
+    <a class="btn primary" href="mailto:kms2086@gmail.com">✉ kms2086@gmail.com</a>
+    <small>© 2026 Minseok Kang</small>
+    <small class="made">Built with Claude Code</small>
+  </div>
+</footer>
+
+<!-- ===== 상세 내용 (카드를 누르면 페이지 안 창으로 열림) ===== -->
+<template id="t-case-d">
+  <div class="case-head">
+    <div class="meta">CASE D · 메가존클라우드 · 2026 · 미수채권 관리</div>
+    <h3>장부를 직접 대조해 찾은 누락 채권</h3>
+  </div>
+  <div class="case-body">
+    <ol class="steps">
+      <li><b>현행 분석</b><p>미수채권은 채권팀이 정리해 주는 목록을 기준으로 관리했습니다. 목록에 따라 회수를 진행하던 중, 거래처원장에 남은 밀린 금액과 목록의 금액이 맞지 않는 건이 보였습니다.</p></li>
+      <li><b>문제 정의</b><p>한 건이라도 어긋난다면 목록 전체를 그대로 믿기 어렵다고 보고, 기준 자료를 정리된 목록이 아닌 원본 장부로 다시 정했습니다.</p></li>
+      <li><b>설계</b><p>담당 고객사는 100곳이 넘었고 사용량에 따라 매달 청구액이 달랐습니다. 모든 고객사의 청구·입금 내역을 엑셀로 정리해 목록과 하나씩 맞춰 보는 방식으로 이틀 동안 전수 대조했습니다.</p></li>
+      <li><b>검증·결과</b><p>목록에 아예 오르지 않은 미수채권 6건을 찾았습니다. 채권팀과 금액을 확정하고 고객별 납부 조건을 조율해 4건을 회수했습니다.</p></li>
+    </ol>
+    <div class="viz" aria-label="미수 목록과 거래처원장 대조">
+      <div class="viz-title">정리된 목록 vs 원본 장부</div>
+      <div class="ledger">
+        <div class="opt">
+          <h4>채권팀 미수 목록</h4>
+          <p>회수 진행의 기준 자료</p>
+          <div class="rows"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="opt pick">
+          <h4>거래처원장</h4>
+          <p>청구·입금 원본 기록</p>
+          <div class="rows"><i class="ok"></i><i class="miss"></i><i class="ok"></i><i class="ok"></i><i class="miss"></i><i class="ok"></i></div>
+        </div>
+      </div>
+      <div class="legend"><span><i></i>목록과 일치</span><span><i class="w"></i>목록에 없던 미수채권</span></div>
+      <div class="arrow">↓ 엑셀로 전 고객사 청구·입금 내역 전수 대조 (이틀)</div>
+      <div class="viz-note">※ 이해를 돕기 위한 개념도입니다.</div>
+      <div class="vstats">
+        <div><b>100곳+</b><span>전수 대조한 고객사</span></div>
+        <div><b>6건</b><span>목록에서 빠진 미수채권</span></div>
+        <div><b>4건</b><span>회수 완료</span></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="t-case-a">
+  <div class="case-head">
+    <div class="meta">CASE A · 2026 · 리드 스코어링 대시보드</div>
+    <h3>AI가 낸 값을 공식 데이터로 검증한 영업 도구</h3>
+  </div>
+  <div class="case-body">
+    <ol class="steps">
+      <li><b>현행 분석</b><p>게임사 소식은 여러 매체에 흩어져 있었고, 기업 규모만으로는 실제 인프라 수요를 가늠하기 어려워 영업 대상 선정이 감에 기대고 있었습니다.</p></li>
+      <li><b>문제 정의</b><p>'어떤 회사에, 언제 연락할 것인가'를 판단할 기준이 없다는 것을 문제로 보고, 클라우드 수요가 생기는 신호를 점수로 바꾸기로 했습니다.</p></li>
+      <li><b>설계</b><p>신규 개발·글로벌 진출 소식 30점, 클라우드 인력 채용 20점, 인력 순증 20점, 매출·급여 20점, 직원 수 10점으로 평가 기준을 세우고, 70점 이상을 우선 접촉 대상으로 정했습니다. 처음에는 뉴스 수집부터 기업 규모와 매출 판단까지 모두 AI에 맡겼습니다.</p></li>
+      <li><b>검증</b><p>이 점수로 실제 연락할 회사를 정해야 했기에 결과를 실제 기업 정보와 대조했습니다. 매출과 직원 수가 실제와 다른 경우가 많았고, AI가 어떤 근거로 그 값을 냈는지도 확인할 수 없었습니다.</p></li>
+      <li><b>재설계</b><p>값마다 믿을 수 있는 출처를 정했습니다. 매출은 DART 공시, 직원 수와 인력 변화는 국민연금 가입자 데이터에서 가져오고, AI는 기사 수집과 분류에만 쓰도록 역할을 나눴습니다. 이후에도 대조를 이어 가며 규모 분류 오류와 회사명 차이로 인한 매출 누락을 고쳤습니다.</p></li>
+    </ol>
+    <div class="viz" aria-label="데이터별 출처와 역할 분리">
+      <div class="viz-title">값마다 정한 출처</div>
+      <ul class="pipe">
+        <li><b>기사</b><span>18개 매체 수집 · 수요 신호 분류 → <strong>AI</strong></span></li>
+        <li><b>매출</b><span><strong>DART Open API</strong> · 공시 원본</span></li>
+        <li><b>인력</b><span><strong>국민연금</strong> 사업장 가입자 데이터 · 직원 수와 증감</span></li>
+      </ul>
+      <div class="viz-title">대조하며 고친 오류</div>
+      <div class="opt"><h4>규모 분류</h4><p>직원 수만 보면 소형 → 두 지표 중 높은 규모 등급 적용</p></div>
+      <div class="opt"><h4>매출 누락</h4><p>공시와 수집 데이터의 회사명 차이 → 회사명 정규화 규칙 추가</p></div>
+      <div class="vstats">
+        <div><b>465곳</b><span>게임사 점수화</span></div>
+        <div><b>18개</b><span>수집 매체</span></div>
+        <div><b>2종</b><span>오류 수정</span></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="t-case-c">
+  <div class="case-head">
+    <div class="meta">CASE C · 메가존클라우드 · 2026 · 게임사 대상 AWS 영업</div>
+    <h3>고객의 게임을 이해해 찾은 맞춤 할인</h3>
+  </div>
+  <div class="case-body">
+    <ol class="steps">
+      <li><b>현행 분석</b><p>고객사의 과금 내역부터 게임과 장르별 서버 아키텍처까지 공부했습니다. 같은 비용이라도 실시간 멀티플레이 게임과 싱글 게임은 서버가 필요한 이유가 달라, 게임을 알아야 비용을 제대로 읽을 수 있었습니다.</p></li>
+      <li><b>문제 정의</b><p>한 고객사는 3~4개월 뒤 출시할 모바일 게임을 개발 중이었고 비용 대부분이 컴퓨팅 자원에 몰려 있었습니다. 출시 후 사용량을 예측하기 어려워, 사용량을 약정하면 쓰지 않는 비용까지 부담할 수 있었습니다.</p></li>
+      <li><b>설계</b><p>사용량 약정 없이 기간만 약정하는 할인 프로그램을 골라, 사용량이 달라져도 부담 없이 할인을 받을 수 있게 제안했습니다.</p></li>
+      <li><b>결과</b><p>계약으로 이어졌고, 고객은 서비스 변경 없이 비용을 약 10% 줄였습니다.</p></li>
+    </ol>
+    <div class="viz" aria-label="사용량 약정과 기간 약정 비교">
+      <div class="viz-title">출시 전이라 사용량을 예측하기 어려운 고객</div>
+      <div class="opt">
+        <h4>사용량 약정</h4>
+        <p>실제 사용량이 약정보다 적으면, 쓰지 않는 비용까지 부담</p>
+        <div class="meter"><span class="use" style="width:58%"></span><span class="waste"></span></div>
+        <div class="legend"><span><i></i>실제 사용량</span><span><i class="w"></i>쓰지 않는 약정분</span></div>
+      </div>
+      <div class="opt pick">
+        <h4>기간만 약정 <em>제안</em></h4>
+        <p>사용량이 달라져도 부담 없이 할인 적용</p>
+        <div class="meter"><span class="use" style="width:58%"></span></div>
+        <div class="legend"><span><i></i>실제 사용량</span></div>
+      </div>
+      <div class="viz-note">※ 이해를 돕기 위한 개념도입니다.</div>
+      <div class="viz-result"><b>약 10%</b><span>서비스 변경 없이 비용 절감 · 계약 체결</span></div>
+    </div>
+  </div>
+</template>
+
+<template id="t-case-b">
+  <div class="case-head">
+    <div class="meta">CASE B · 개인 프로젝트 · 2026.11 · 친구와 함께 쓰는 지원 관리 웹앱</div>
+    <h3>기존 업무 방식을 분석해 설계한 구직 플래너</h3>
+  </div>
+  <div class="case-body">
+    <ol class="steps">
+      <li><b>현행 분석</b><p>기획에 앞서 둘이 노션으로 지원을 관리하던 방식을 분석했습니다. 공고와 마감을 정리하고, 서로의 자기소개서에 댓글로 의견을 주고받는 일이 중심이었습니다.</p></li>
+      <li><b>요구사항 정의</b><p>공고·마감 정리와 자기소개서 상호 피드백을 핵심 기능으로 정하고, 공고를 일일이 옮겨 적는 수고를 줄여야 할 과제로 잡았습니다.</p></li>
+      <li><b>설계</b><p>기존 노션 기록을 모두 옮겨 그대로 이어 쓸 수 있게 하고, 링크나 캡처를 올리면 AI가 마감일과 문항을 정리해 넣도록 만들었습니다.</p></li>
+      <li><b>검증·개선</b><p>같이 쓰며 필요한 점이 나오면 고치고, 다시 써 보며 실제로 편해졌는지 확인했습니다. 사용자의 필요는 업무 속 불편에서 드러난다는 것을 배웠습니다.</p></li>
+    </ol>
+    <div class="viz" aria-label="현행 방식에서 기능으로">
+      <div class="viz-title">현행 방식 (노션)</div>
+      <div class="tags"><span>공고·마감 정리</span><span>자기소개서 상호 피드백</span><span>지원 결과 기록</span></div>
+      <div class="arrow">↓ 그대로 옮길 기능과 줄일 수고를 나눔</div>
+      <div class="opt pick"><h4>AI 공고 정리 <em>새 기능</em></h4><p>공고 링크·캡처 → 마감일과 자기소개서 문항 자동 입력</p></div>
+      <div class="viz-title">함께 쓰며 더한 것</div>
+      <div class="tags on"><span>문장 골라 댓글 달기</span><span>계정별 읽기·댓글 권한</span><span>휴대폰 달력 화면</span></div>
+      <div class="vstats">
+        <div><b>전량</b><span>노션 지원 기록 이관</span></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+  <template id="t-proj-pulse">
+  <div class="proj-top">
+    <div class="proj-info">
+      <div class="meta">PROJECT · 2026.05 – 06 · 개인</div>
+      <div class="tag-row"><span class="tag">Python · Flask</span><span class="tag">DART Open API</span><span class="tag">국민연금 API</span><span class="tag">클로드 코드 (CLI)</span></div>
+      <h3>리드 스코어링 대시보드</h3>
+      <div class="sub">게임 뉴스 · 산업 신호 수집 + 영업 대상 점수화</div>
+      <dl>
+        <dt>문제</dt><dd>게임사 소식은 여러 매체에 흩어져 있고, 기업 규모만으로는 실제 인프라 수요를 가늠하기 어려웠습니다.</dd>
+        <dt>해결</dt><dd>국내외 18개 매체의 기사를 모아 신규 개발·글로벌 진출 같은 신호를 키워드로 분류하고, DART와 국민연금 API로 매출과 인력 변화를 붙여 게임사 465곳을 0~100점으로 평가했습니다.</dd>
+        <dt>역할</dt><dd>기획, 신호 정의, 점수 기준 설계, 결과 검증을 직접 맡았고, 구현은 클로드 코드를 CLI 환경에서 활용했습니다.</dd>
+      </dl>
+    </div>
+    <div class="proj-hero"><div class="shot" data-full="../assets/img/crawler-dir.jpg"><img src="../assets/img/crawler-dir.jpg" alt="게임사 디렉토리 화면"></div></div>
+  </div>
+  <div class="proj-flow">
+    <div class="flow">
+      <div class="step"><span>STEP 1</span><p>18개 매체 뉴스 수집 · 영문 자동 번역</p></div>
+      <div class="step"><span>STEP 2</span><p>수요 신호 키워드로 기사 분류</p></div>
+      <div class="step"><span>STEP 3</span><p>DART·국민연금 API로 매출·인력 연동</p></div>
+      <div class="step"><span>STEP 4</span><p>점수화 → 우선 접촉 대상 선별</p></div>
+    </div>
+  </div>
+  <div class="proj-gallery">
+    <figure><div class="shot" data-full="../assets/img/crawler-dir.jpg"><img src="../assets/img/crawler-dir.jpg" alt="디렉토리"></div>
+      <figcaption><b>게임사 디렉토리</b>465곳을 점수순으로 정렬하고 핫·관심·일반으로 분류</figcaption></figure>
+    <figure><div class="shot" data-full="../assets/img/crawler-signal.jpg"><img src="../assets/img/crawler-signal.jpg" alt="신호 필터"></div>
+      <figcaption><b>신호 필터</b>글로벌 진출 등 수요 신호가 있는 기사만 모아 보기</figcaption></figure>
+    <figure><div class="shot" data-full="../assets/img/crawler-jobs.jpg"><img src="../assets/img/crawler-jobs.jpg" alt="채용 신호"></div>
+      <figcaption><b>채용 신호</b>게임사 서버·인프라 채용 공고를 회사 단위로 집계</figcaption></figure>
+  </div>
+</template>
+
+  <template id="t-proj-jobplanner">
+  <div class="proj-top">
+    <div class="proj-info">
+      <div class="meta">PROJECT · 2026.11 · 개인</div>
+      <div class="tag-row"><span class="tag">HTML · JavaScript</span><span class="tag">Google Apps Script</span><span class="tag">Claude API</span><span class="tag">클로드 코드 (CLI)</span></div>
+      <h3>구직 플래너</h3>
+      <div class="sub">공고·마감·자기소개서 관리 웹앱</div>
+      <dl>
+        <dt>현행 분석</dt><dd>둘이 노션으로 지원을 관리하던 방식을 먼저 분석했습니다. 공고와 마감을 정리하고, 서로의 자기소개서에 댓글로 의견을 주고받는 일이 중심이었습니다.</dd>
+        <dt>설계</dt><dd>공고·마감 정리와 자기소개서 상호 피드백을 핵심 기능으로 정하고, 기존 노션 기록을 모두 옮겨 그대로 이어 쓸 수 있게 했습니다. 공고를 옮겨 적는 수고는 링크나 캡처를 올리면 AI가 마감일과 문항을 정리해 넣도록 줄였습니다.</dd>
+        <dt>개선</dt><dd>함께 쓰며 필요한 점이 나오면 고치고 다시 써 보며 확인했습니다. 문장을 골라 댓글 달기, 계정별 읽기·댓글 권한, 휴대폰 달력 화면이 이렇게 더해졌습니다.</dd>
+        <dt>역할</dt><dd>기획, 화면 설계, 데이터 구조 설계, 사용 후 개선을 직접 맡았고, 구현은 클로드 코드를 활용했습니다.</dd>
+      </dl>
+    </div>
+    <div class="proj-hero"><div class="shot" data-full="img/jobplanner-cal.jpg"><img src="img/jobplanner-cal.jpg" alt="구직 플래너 달력 화면"></div></div>
+  </div>
+  <div class="proj-flow">
+    <div class="flow">
+      <div class="step"><span>STEP 1</span><p>노션 지원 관리 방식 분석</p></div>
+      <div class="step"><span>STEP 2</span><p>핵심 기능 정의 · 기존 기록 이관</p></div>
+      <div class="step"><span>STEP 3</span><p>AI 공고 정리로 입력 수고 줄이기</p></div>
+      <div class="step"><span>STEP 4</span><p>함께 쓰며 불편을 기능으로 반영</p></div>
+    </div>
+  </div>
+  <div class="proj-gallery">
+    <figure><div class="shot" data-full="img/jobplanner-cal.jpg"><img src="img/jobplanner-cal.jpg" alt="달력 화면"></div>
+      <figcaption><b>달력</b>서류 마감·인적성·면접 일정과 오늘 할 일, 마감 임박 공고를 한 화면에</figcaption></figure>
+    <figure><div class="shot" data-full="img/jobplanner-detail.jpg"><img src="img/jobplanner-detail.jpg" alt="공고 상세 화면"></div>
+      <figcaption><b>공고 상세</b>전형 단계·일정·할 일과 자기소개서 답변, 문장 단위 댓글</figcaption></figure>
+    <figure><div class="shot" data-full="img/jobplanner-add.jpg"><img src="img/jobplanner-add.jpg" alt="공고 추가 화면"></div>
+      <figcaption><b>공고 추가</b>링크·캡처·본문을 올리면 AI가 마감일과 문항을 정리</figcaption></figure>
+  </div>
+  <p class="note">※ 화면은 샘플 데이터이며, 회사 이름은 가상의 이름으로 바꿨습니다.</p>
+</template>
+
+<template id="t-proj-planner">
+  <div class="proj-top">
+    <div class="proj-info">
+      <div class="meta">PROJECT · 2026.06 · 메가존클라우드 재직 중 개인 업무용</div>
+      <div class="tag-row"><span class="tag">HTML · JavaScript</span><span class="tag">localStorage</span><span class="tag">클로드 코드 (CLI)</span></div>
+      <h3>세일즈 플래너</h3>
+      <div class="sub">업무 일정 + 계약 진행 관리 웹앱</div>
+      <dl>
+        <dt>문제</dt><dd>여러 계약을 동시에 진행하면서 고객 회신 지연, 필수 단계 누락, 진행 상황 파악의 어려움이 반복되었습니다.</dd>
+        <dt>해결</dt><dd>매일 쓰는 일정 관리를 중심에 두고 계약 관리 기능을 보조로 더했습니다. 오늘·주간·월간·회고·고객사·분석 6개 화면에서 회신이 필요한 업무, 기한이 지난 일, 빠진 단계를 한눈에 볼 수 있게 했습니다.</dd>
+        <dt>설계 판단</dt><dd>계약 자동화를 전면에 두면 매일 쓰지 않게 된다고 보고, 일정 관리를 본체로 두도록 처음 기획을 바꿨습니다.</dd>
+        <dt>역할</dt><dd>기획, 화면 설계, 네 차례의 피드백 반영 개선을 직접 맡았고, 구현은 클로드 코드를 활용했습니다. 사내 시스템 연동 전 단계까지 완성했습니다.</dd>
+      </dl>
+    </div>
+    <div class="proj-hero"><div class="shot" data-full="../assets/img/planner-today.jpg"><img src="../assets/img/planner-today.jpg" alt="세일즈 플래너 오늘 화면"></div></div>
+  </div>
+  <div class="proj-flow">
+    <div class="flow">
+      <div class="step"><span>STEP 1</span><p>월·주·일 단위 업무 일정 관리</p></div>
+      <div class="step"><span>STEP 2</span><p>계약 업무에 진행 단계 표시</p></div>
+      <div class="step"><span>STEP 3</span><p>회신 지연 · 단계 누락 알림</p></div>
+      <div class="step"><span>STEP 4</span><p>회고로 미룬 이유 기록 · 패턴 분석</p></div>
+    </div>
+  </div>
+  <div class="proj-gallery">
+    <figure><div class="shot" data-full="../assets/img/planner-today.jpg"><img src="../assets/img/planner-today.jpg" alt="오늘 화면"></div>
+      <figcaption><b>오늘</b>보낼 리마인드, 회신이 필요한 일, 빠진 계약 단계를 한 화면에</figcaption></figure>
+    <figure><div class="shot" data-full="../assets/img/planner-week.jpg"><img src="../assets/img/planner-week.jpg" alt="주간 화면"></div>
+      <figcaption><b>주간</b>기간 업무를 띠로 표시하고, 회신이 필요한 건을 따로 모아 보기</figcaption></figure>
+    <figure><div class="shot" data-full="../assets/img/planner-retro.jpg"><img src="../assets/img/planner-retro.jpg" alt="회고 화면"></div>
+      <figcaption><b>회고</b>기한이 지난 일에 미룬 이유와 새 날짜를 직접 기록</figcaption></figure>
+  </div>
+  <p class="note">※ 화면은 샘플 데이터이며, 고객사 이름은 가렸습니다.</p>
+</template>
+
+<dialog class="dlg" id="dlg" aria-label="상세 내용">
+  <div class="dlg-in">
+    <div class="dlg-bar"><button class="dlg-x" type="button" id="dlgX" aria-label="닫기">✕</button></div>
+    <div class="dlg-body" id="dlgBody"></div>
+  </div>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="이미지 크게 보기"><img alt=""></dialog>
+
+<script>
+  // theme toggle (per-viewer convenience only)
+  (function(){
+    var root=document.documentElement, key='km-theme';
+    try{var t=localStorage.getItem(key); if(t) root.setAttribute('data-theme',t);}catch(e){}
+    document.getElementById('themeBtn').addEventListener('click',function(){
+      var cur=root.getAttribute('data-theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+      var next=cur==='dark'?'light':'dark';
+      root.setAttribute('data-theme',next);
+      try{localStorage.setItem(key,next);}catch(e){}
+    });
+  })();
+  // PC / 모바일 보기 전환
+  (function(){
+    var root=document.documentElement, btn=document.getElementById('viewBtn'),
+        meta=document.querySelector('meta[name=viewport]'), key='km-view',
+        narrow=function(){return matchMedia('(max-width: 760px)').matches;}, mode='';
+    try{mode=sessionStorage.getItem(key)||'';}catch(e){}
+    function save(v){try{v?sessionStorage.setItem(key,v):sessionStorage.removeItem(key);}catch(e){}}
+    if(mode==='pc') meta.setAttribute('content','width=1280');
+    if(mode==='m') root.classList.add('m');
+    function label(){
+      var showingMobile = root.classList.contains('m') || (narrow() && mode!=='pc');
+      btn.textContent = showingMobile ? 'PC로 보기' : '모바일로 보기';
+    }
+    label();
+    btn.addEventListener('click',function(){
+      if(mode==='pc'){ // 휴대폰에서 PC 배치로 보던 중 → 원래 모바일로
+        save(''); meta.setAttribute('content','width=device-width, initial-scale=1'); location.reload(); return;
+      }
+      if(mode==='m'){ // PC에서 모바일 배치로 보던 중 → PC로
+        mode=''; save(''); root.classList.remove('m'); label(); scrollTo(0,0); return;
+      }
+      if(narrow()){ // 휴대폰 → PC 배치
+        mode='pc'; save('pc'); meta.setAttribute('content','width=1280'); label(); return;
+      }
+      mode='m'; save('m'); root.classList.add('m'); label(); scrollTo(0,0); // PC → 모바일 배치
+    });
+  })();
+  // 상세 창(페이지 안 페이지) + 이미지 크게 보기
+  (function(){
+    var dlg=document.getElementById('dlg'), body=document.getElementById('dlgBody'),
+        lb=document.getElementById('lb'), lbImg=lb.querySelector('img');
+    function tpl(id){return document.getElementById('t-'+id);}
+    function open(id){
+      var t=tpl(id); if(!t) return false;
+      body.innerHTML=''; body.appendChild(t.content.cloneNode(true));
+      if(!dlg.open) dlg.showModal();
+      body.scrollTop=0;
+      try{history.replaceState(null,'','#'+id);}catch(e){}
+      return true;
+    }
+    dlg.addEventListener('close',function(){
+      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+    });
+    document.getElementById('dlgX').addEventListener('click',function(){dlg.close();});
+    dlg.addEventListener('click',function(e){if(e.target===dlg) dlg.close();});
+    lb.addEventListener('click',function(){lb.close();});
+    document.addEventListener('click',function(e){
+      var o=e.target.closest('[data-open]');
+      if(o){open(o.dataset.open);return;}
+      var full=e.target.closest('[data-full]');
+      if(full){lbImg.src=full.dataset.full;lb.showModal();return;}
+      var a=e.target.closest('a[href^="#"]');
+      if(a && tpl(a.getAttribute('href').slice(1))){e.preventDefault();open(a.getAttribute('href').slice(1));}
+    });
+    if(location.hash) open(location.hash.slice(1));
+  })();
+  // reveal on scroll
+  (function(){
+    var els=document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
