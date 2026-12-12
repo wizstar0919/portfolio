@@ -416,6 +416,26 @@
   .ace-note{margin-top:14px;font-size:13px;color:var(--ink-3)}
   .plan h4{font-size:19px;letter-spacing:-.02em;line-height:1.4;margin-top:4px}
   .plan p{font-size:15px;color:var(--ink-2);margin-top:10px;text-wrap:pretty}
+  /* 프로필: 경력·학력·활동 / 자격·도구 2단 */
+  .pcols{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .pcols>div{min-width:0}
+  .pblk + .pblk{margin-top:40px}
+  .pblk h3{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--accent);padding-bottom:10px;border-bottom:1px solid var(--ink-3)}
+  .pblk .row{grid-template-columns:120px 1fr}
+  .pblk .row .d{white-space:nowrap}
+  .pblk .row:last-child{padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .pblk .tool{align-items:center}
+  .pblk .tool .d{font-weight:600;color:var(--ink-2);padding:0}
+  .pblk .logos{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .pblk .logo-item{width:auto;min-width:0}
+  .pblk .logo-tile{width:46px;height:46px;border-radius:12px;margin:0 auto}
+  .pblk .logo-tile img{width:25px;height:25px}
+  .pblk .logo-tile.txt{font-size:15px}
+  .pblk .logo-item span{font-size:11.5px;margin-top:6px;letter-spacing:-.02em}
+  @media (max-width:960px){.pcols{grid-template-columns:1fr;gap:40px}}
+  @media (max-width:560px){.pblk .tool{grid-template-columns:1fr;gap:10px}}
+  html.m .pcols{grid-template-columns:1fr;gap:40px}
+  html.m .pblk .tool{grid-template-columns:1fr;gap:10px}
 </style>
 </head>
 <body>
@@ -425,12 +445,12 @@
     <a href="#top" class="logo">강민석의 포트폴리오</a>
     <div class="nav-right">
       <ul>
+        <li><a href="#profile">Profile</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#fit">Fit</a></li>
         <li><a href="#cases">Cases</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#reports">Reports</a></li>
-        <li><a href="#profile">Profile</a></li>
         <li><a href="#plan">Plan</a></li>
       </ul>
       <button class="view-btn" id="viewBtn" type="button">모바일로 보기</button>
@@ -465,9 +485,51 @@
     </div>
   </section>
 
-<section class="block soft" id="experience">
+<section class="block soft" id="profile">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">01 — EXPERIENCE</div><h2>경력</h2></div>
+      <div class="sec-head reveal"><div class="num">01 — PROFILE</div><h2>프로필</h2></div>
+      <div class="pcols">
+        <div class="reveal">
+          <div class="pblk">
+            <h3>EXPERIENCE · 경력</h3>
+            <div class="row"><div class="d">2026.03 – 2026.07</div><div class="t">메가존클라우드<small>Game 2 · 세일즈 매니저 · 게임사 대상 AWS 영업</small></div></div>
+            <div class="row"><div class="d">2025.07 – 2025.12</div><div class="t">인터엑스<small>AM사업개발팀 · 인턴매니저 · 제조 AI 솔루션 영업</small></div></div>
+          </div>
+          <div class="pblk">
+            <h3>EDUCATION · 학력</h3>
+            <div class="row"><div class="d">2019.03 – 2025.08</div><div class="t">강남대학교 경제금융전공<small>졸업 · 학점 3.57 / 4.5</small></div></div>
+            <div class="row"><div class="d">2015.03 – 2018.02</div><div class="t">상문고등학교<small>인문계열 졸업</small></div></div>
+          </div>
+          <div class="pblk">
+            <h3>ACTIVITY · 활동</h3>
+            <div class="row"><div class="d">2024.09 – 2025.12</div><div class="t">대학생연합가치투자동아리 SURI<small>가치투자 기반 기업·산업 분석 · 90~100명 규모 동아리 운영진</small></div></div>
+            <div class="row"><div class="d">2025.03 – 2025.06</div><div class="t">SENSE 시사토론 스터디<small>시황 점검·주요 이슈 분석 및 토론 (주 4회, 기사 5건 스크랩)</small></div></div>
+            <div class="row"><div class="d">2020.03 – 2022.05</div><div class="t">강남대학교 타키온즈<small>야구동아리 회장 · 사회인 야구 리그 참여 및 정기 연습 주도</small></div></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="pblk">
+            <h3>CERTIFICATE · 자격 · 어학</h3>
+            <div class="row"><div class="d">2024.06</div><div class="t">투자자산운용사</div></div>
+            <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified AI Practitioner</div></div>
+            <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified Cloud Practitioner</div></div>
+            <div class="row"><div class="d">2024.12</div><div class="t">OPIc IH</div></div>
+          </div>
+          <div class="pblk">
+            <h3>TOOLS · 도구</h3>
+            <div class="row tool"><div class="d">생성형 AI</div><div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/claude.svg" alt="Claude"></div><span>Claude</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/openai.svg" alt="ChatGPT"></div><span>ChatGPT</span></div></div></div>
+            <div class="row tool"><div class="d">CRM &amp; ERP</div><div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/salesforce.svg" alt="Salesforce"></div><span>Salesforce</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#0f4c81">SP</div><span>Salespoint</span></div><div class="logo-item"><div class="logo-tile"><img src="img/amaranth.png" alt="Amaranth"></div><span>Amaranth</span></div></div></div>
+            <div class="row tool"><div class="d">협업 &amp; 생산성</div><div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/slack.svg" alt="Slack"></div><span>Slack</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/notion.svg" alt="Notion"></div><span>Notion</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/obsidian.svg" alt="Obsidian"></div><span>Obsidian</span></div></div></div>
+            <div class="row tool"><div class="d">OA</div><div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/excel.svg" alt="Excel"></div><span>Excel</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/word.svg" alt="Word"></div><span>Word</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/powerpoint.svg" alt="PowerPoint"></div><span>PowerPoint</span></div><div class="logo-item"><div class="logo-tile"><img src="img/hangul.svg" alt="한글"></div><span>한글</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/google.svg" alt="Google Workspace"></div><span>Google Workspace</span></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="num">02 — EXPERIENCE</div><h2>경력</h2></div>
 
       <article class="xp reveal">
         <div class="xp-side">
@@ -536,9 +598,9 @@
   </section>
 
   <!-- FIT -->
-  <section class="block" id="fit">
+  <section class="block soft" id="fit">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">02 — FIT</div><h2>금융권 IT영업 직무와 관련 경험</h2>
+      <div class="sec-head reveal"><div class="num">03 — FIT</div><h2>금융권 IT영업 직무와 관련 경험</h2>
         <p>채용공고의 주요 업무를 기준으로 관련 경험을 정리하고, 금융 고객에 대한 이해를 더했습니다.</p></div>
       <div class="fit reveal">
         <div class="fit-row head"><div>주요 업무</div><div>관련 경험</div><div style="text-align:right">자세히</div></div>
@@ -596,9 +658,9 @@
   </section>
 
   <!-- CASES -->
-  <section class="block soft" id="cases">
+  <section class="block" id="cases">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">03 — CASES</div><h2>대표 사례</h2>
+      <div class="sec-head reveal"><div class="num">04 — CASES</div><h2>대표 사례</h2>
         <p>상황 → 확인 → 제안 → 결과 순서로 정리했습니다. 카드를 누르면 자세한 내용을 볼 수 있습니다.</p></div>
       <div class="cgrid">
         <button class="ccard reveal" type="button" data-open="case-a">
@@ -641,9 +703,9 @@
     </div>
   </section>
 
-<section class="block" id="projects">
+<section class="block soft" id="projects">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">04 — PROJECTS</div><h2>직접 만든 영업 도구</h2>
+      <div class="sec-head reveal"><div class="num">05 — PROJECTS</div><h2>직접 만든 영업 도구</h2>
         <p>영업하며 필요했던 도구를 직접 기획하고 클로드 코드로 구현했습니다. 카드를 누르면 화면과 설명을 볼 수 있습니다.</p></div>
       <div class="pgrid three">
         <button class="pcard reveal" type="button" data-open="proj-pulse">
@@ -683,9 +745,9 @@
     </div>
   </section>
 
-<section class="block soft" id="reports">
+<section class="block" id="reports">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">05 — REPORTS</div><h2>기업 분석 자료</h2>
+      <div class="sec-head reveal"><div class="num">06 — REPORTS</div><h2>기업 분석 자료</h2>
         <p>대학생연합가치투자동아리 SURI에서 가설을 세우고, 사업보고서와 재무제표로 검증하고 고쳐 가며 직접 작성했습니다.<br class="br-d"> 표지를 누르면 크게 볼 수 있고, 보기를 누르면 PDF 전문이 열립니다.</p></div>
       <div class="rep-group">SURI 활동 <span>기업 분석 리포트 · 실전 투자 모임 발표</span></div>
       <div class="reports">
@@ -717,51 +779,9 @@
     </div>
   </section>
 
-<section class="block" id="skills">
+<section class="block soft" id="plan">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="num">06 — SKILLS</div><h2>사용할 수 있는 도구</h2></div>
-      <div class="skills">
-        <div class="card sk reveal"><h4>생성형 AI</h4><p>CLI·앱 기반 바이브 코딩 및 세일즈 데이터 분석</p>
-          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/claude.svg" alt="Claude"></div><span>Claude</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/openai.svg" alt="ChatGPT"></div><span>ChatGPT</span></div></div></div>
-        <div class="card sk reveal"><h4>CRM &amp; ERP</h4><p>고객·리드 관리 및 영업활동·업무 데이터 관리</p>
-          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/salesforce.svg" alt="Salesforce"></div><span>Salesforce</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#0f4c81">SP</div><span>Salespoint</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#1d6fd8">AM</div><span>Amaranth</span></div></div></div>
-        <div class="card sk reveal"><h4>협업 &amp; 생산성</h4><p>업무 일정, 프로젝트 관리 등 커뮤니케이션</p>
-          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/slack.svg" alt="Slack"></div><span>Slack</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/notion.svg" alt="Notion"></div><span>Notion</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/obsidian.svg" alt="Obsidian"></div><span>Obsidian</span></div></div></div>
-        <div class="card sk reveal"><h4>OA</h4><p>제안서, 발표자료 등 실무 문서 작성</p>
-          <div class="logos"><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/excel.svg" alt="Excel"></div><span>Excel</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/word.svg" alt="Word"></div><span>Word</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/powerpoint.svg" alt="PowerPoint"></div><span>PowerPoint</span></div><div class="logo-item"><div class="logo-tile txt" style="color:#1a73e8">한</div><span>한글</span></div><div class="logo-item"><div class="logo-tile"><img src="../assets/icons/google.svg" alt="Google Workspace"></div><span>Google Workspace</span></div></div></div>
-      </div>
-    </div>
-  </section>
-
-<section class="block soft" id="profile">
-    <div class="wrap">
-      <div class="sec-head reveal"><div class="num">07 — PROFILE</div><h2>학력 · 활동 · 자격</h2></div>
-      <div class="profile">
-        <div class="card reveal">
-          <h3>EDUCATION · 학력</h3>
-          <div class="row"><div class="d">2019.03 – 2025.08</div><div class="t">강남대학교 경제금융전공<small>졸업 · 학점 3.57 / 4.5</small></div></div>
-          <div class="row"><div class="d">2015.03 – 2018.02</div><div class="t">상문고등학교<small>인문계열 졸업</small></div></div>
-        </div>
-        <div class="card reveal">
-          <h3>ACTIVITY · 활동</h3>
-          <div class="row"><div class="d">2024.09 – 2025.12</div><div class="t">대학생연합가치투자동아리 SURI<small>가치투자 기반 기업·산업 분석 · 90~100명 규모 동아리 운영진</small></div></div>
-          <div class="row"><div class="d">2025.03 – 2025.06</div><div class="t">SENSE 시사토론 스터디<small>시황 점검·주요 이슈 분석 및 토론 (주 4회, 기사 5건 스크랩)</small></div></div>
-          <div class="row"><div class="d">2020.03 – 2022.05</div><div class="t">강남대학교 타키온즈<small>야구동아리 회장 · 사회인 야구 리그 참여 및 정기 연습 주도</small></div></div>
-        </div>
-        <div class="card reveal">
-          <h3>CERTIFICATE · 자격 · 어학</h3>
-          <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified AI Practitioner</div></div>
-          <div class="row"><div class="d">2026.04</div><div class="t">AWS Certified Cloud Practitioner</div></div>
-          <div class="row"><div class="d">2024.12</div><div class="t">OPIc IH</div></div>
-          <div class="row"><div class="d">2024.06</div><div class="t">투자자산운용사</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-<section class="block" id="plan">
-    <div class="wrap">
-      <div class="sec-head reveal"><div class="num">08 — PLAN</div><h2>입사 후 계획</h2>
+      <div class="sec-head reveal"><div class="num">07 — PLAN</div><h2>입사 후 계획</h2>
         <p>고객이 새로운 IT 투자를 검토할 때 가장 먼저 찾는 금융 IT 영업 담당자가 되는 것이 목표입니다.</p></div>
       <div class="profile plan">
         <div class="card reveal">
